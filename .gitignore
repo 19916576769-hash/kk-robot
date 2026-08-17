@@ -1,0 +1,23 @@
+# ---- 记忆/数据 ----
+bot_memory.json
+kk_memory.json
+
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.venv/
+venv/
+
+# ---- 测试临时文件 ----
+sample_test.jpg
+*.tmp
+
+# ---- 系统 ----
+.DS_Store
+Thumbs.db
+
+# ---- 密钥(强烈建议不要提交任何真实 Key) ----
+*.key
+.env
